@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed">#6750A4</color>
+    
+    <!-- Card stroke color selector -->
+    <color name="card_stroke_selected">@color/seed</color>
+    <color name="card_stroke_default">@android:color/transparent</color>
+</resources>

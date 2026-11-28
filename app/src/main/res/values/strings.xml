@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Refocus</string>
+    
+    <!-- Main Activity -->
+    <string name="enable_auto_launch">Auto-Launch on Unlock</string>
+    <string name="status_enabled">Monitoring unlocks • Service running</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="status_no_app">Select an app first</string>
+    
+    <string name="launch_delay">Launch Delay</string>
+    <string name="delay_value_default">300 ms</string>
+    <string name="delay_value_format">%d ms</string>
+    
+    <string name="test_launch">Test Launch Now</string>
+    
+    <string name="select_app_to_launch">Select App to Launch</string>
+    <string name="select_app_description">Choose which app opens automatically when you unlock your phone.</string>
+    
+    <string name="prelaunch_title">Pre-launch on Screen Off</string>
+    <string name="prelaunch_summary">Start loading the app when screen turns off (experimental). Makes launch faster when you unlock.</string>
+    
+    <string name="how_it_works">How It Works</string>
+    <string name="how_it_works_description">When enabled, Refocus runs a background service that monitors when you unlock your phone. After unlocking, it automatically opens your selected app to help you stay focused on your priorities.\n\nThe app uses minimal battery as it only responds to unlock events.</string>
+    
+    <!-- Accessibility -->
+    <string name="app_icon_description">App icon</string>
+    <string name="selected_description">Selected</string>
+    
+    <!-- Messages -->
+    <string name="please_select_app">Please select an app first</string>
+    <string name="auto_launch_enabled">Auto-launch enabled</string>
+    <string name="auto_launch_disabled">Auto-launch disabled</string>
+    <string name="cannot_launch_app">Cannot launch selected app</string>
+    <string name="error_launching">Error: %s</string>
+    <string name="notification_permission_required">Notification permission is required for the service to run</string>
+    
+    <!-- Battery optimization -->
+    <string name="battery_optimization_title">Disable Battery Optimization</string>
+    <string name="battery_optimization_message">For reliable unlock detection, please disable battery optimization for Refocus. This prevents Android from killing the monitoring service.</string>
+    <string name="battery_optimization_disable">Disable</string>
+    <string name="battery_optimization_later">Later</string>
+    <string name="battery_optimization_failed">Could not open battery settings. Please manually disable battery optimization for Refocus in Settings.</string>
+    
+    <!-- Overlay permission -->
+    <string name="overlay_permission_title">Permission Required</string>
+    <string name="overlay_permission_message">To automatically launch your selected app when you unlock your phone, Refocus needs the \'Display over other apps\' permission.\n\nThis permission is ONLY used to launch the app you select. No overlays or pop-ups will be shown.</string>
+    <string name="overlay_permission_grant">Grant Permission</string>
+    <string name="overlay_permission_later">Maybe Later</string>
+    <string name="overlay_permission_denied">Permission denied - auto-launch won\'t work properly</string>
+    <string name="overlay_permission_granted">Permission granted!</string>
+    <string name="overlay_permission_required">Overlay permission is required to launch apps on unlock</string>
+</resources>
